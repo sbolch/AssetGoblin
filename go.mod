@@ -3,7 +3,7 @@ module assetgoblin
 go 1.27.3
 
 require (
-	charm.land/lipgloss/v2 v2.0.6
+	charm.land/lipgloss/v2 v2.1.1
 	github.com/Masterminds/semver/v3 v3.5.0
 	github.com/charmbracelet/x/term v0.2.2
 	github.com/creativeprojects/go-selfupdate v1.7.0
